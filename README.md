@@ -11,7 +11,7 @@
 ## 🚀 Projects
 
 
-- 🎣 Phishing URL Detector  
+- 🎣 Phishing URL Detector
    🔗 https://github.com/Aishwaryeahh-cy/Phishing-Detector_
   A beginner-friendly Python program that scans URLs for common phishing keywords..
 
