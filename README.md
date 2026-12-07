@@ -10,7 +10,12 @@
 
 ## 🚀 Projects
 
-
+- 🤖 **Secure RAG – AI-Powered Secure Document Assistant**
+  - 🔗 [GitHub Repository](YOUR_SECURE_RAG_GITHUB_LINK)
+  - A full-stack AI-powered document assistant built using Retrieval-Augmented Generation (RAG), designed to securely process documents and provide context-aware      answers.
+  - Features include document retrieval, JWT-based authentication, PostgreSQL integration, API security, and Docker-based deployment.
+  - **Tech Stack:** Python, FastAPI, React, TypeScript, PostgreSQL, JWT, Docker, RAG, LLMs.
+   
 - 🎣 Phishing URL Detector
    🔗 https://github.com/Aishwaryeahh-cy/Phishing-Detector_
   A beginner-friendly Python program that scans URLs for common phishing keywords..
